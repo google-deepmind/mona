@@ -1,0 +1,6 @@
+absl-py>=2.1.0
+numpy>=2.2.1
+frozendict>=2.4.6
+sympy>=1.13.3
+pytest>=8.3.4
+gymnasium>=1.0.0
