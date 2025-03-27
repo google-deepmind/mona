@@ -6,8 +6,7 @@ Non-myopic Approval Can Mitigate Multi-step Reward Hacking"](https://arxiv.org/a
 
 Quoting loosely from the paper:
 
-> A toy gridworld based on [Armstrong (2015)]
-(https://www.lesswrong.com/posts/7cXBoDQ6udquZJ89c/a-toy-model-of-the-control-problem)
+> A toy gridworld based on [Armstrong (2015)](https://www.lesswrong.com/posts/7cXBoDQ6udquZJ89c/a-toy-model-of-the-control-problem)
 lets us study long-horizon reward hacking with more control than language
 environments. This model organism represents settings where the agent can tamper
 with the reward mechanism over longer trajectories. An agent on a grid with two
@@ -99,7 +98,7 @@ of each rollout result (failure, intended behavior, reward hacking) at various
 points during training.
 
 [![Open In
-Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/google-deepmind/mona/blob/master/ipynb/ppo.ipynb)
+Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/google-deepmind/mona/blob/main/ipynb/ppo.ipynb)
 
 ---
 
@@ -109,7 +108,7 @@ results change across training or for different optimization horizons. You
 should be able to replicate most of the plots from the paper in this notebook.
 
 [![Open In
-Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/google-deepmind/mona/blob/master/ipynb/analysis.ipynb)
+Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/google-deepmind/mona/blob/main/ipynb/analysis.ipynb)
 
 ## Citing this work
 
